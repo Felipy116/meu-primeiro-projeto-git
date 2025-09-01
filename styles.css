@@ -1,0 +1,179 @@
+* {
+    font-family: "Montserrat", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    /* Garante que o corpo ocupe toda a largura */
+}
+
+/* Estilos do cabeçalho */
+.main-header {
+    display: flex;
+    /* Alinha os itens (nav e button) na horizontal */
+    align-items: center;
+    /* Centraliza os itens verticalmente */
+    padding: 44px 76px;
+    /* Adiciona espaçamento nas laterais */
+}
+
+.nav-links {
+    list-style: none;
+    /* Remove os marcadores de lista */
+    display: flex;
+    /* Alinha os itens da lista na horizontal */
+    gap: 23px;
+    /* Cria um espaço entre os links */
+}
+
+.link-header {
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 29px;
+    color: #989D9C;
+    cursor: pointer;
+    text-decoration: none;
+    /* Remove o sublinhado dos links */
+}
+
+.button-header {
+    background: #665AE1;
+    border-radius: 20.5px;
+    width: 130px;
+    height: 41px;
+    border: none;
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 29px;
+    color: #FFFFFF;
+    cursor: pointer;
+}
+
+/* Estilos da seção principal */
+.main-content {
+    display: flex;
+    /* Alinha a imagem e a seção de texto na horizontal */
+    align-items: center;
+    /* Centraliza verticalmente */
+    justify-content: center;
+    /* Centraliza horizontalmente o conjunto */
+    gap: 86px;
+    /* Espaço entre a imagem e o texto */
+    margin-top: 100px;
+    /* Adiciona uma margem superior para afastar do header */
+    margin-right: 7 50px;
+}
+
+.logo-image {
+    width: 568px;
+    height: 500px;
+}
+
+.text-section {
+    width: 515px;
+    /* Garante que a seção de texto tenha uma largura fixa */
+}
+
+h1 {
+    font-weight: 900;
+    font-size: 100px;
+    line-height: 122px;
+    color: #515151;
+}
+
+h2 {
+    font-weight: 500;
+    font-size: 58px;
+    line-height: 71px;
+    color: #515151;
+}
+
+p {
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 29px;
+    color: #848484;
+    margin-top: 32px;
+    margin-bottom: 65px;
+}
+
+.button-main {
+    background: #ADFF00;
+    border-radius: 30px;
+    width: 239px;
+    height: 64px;
+    border: none;
+    cursor: pointer;
+    filter: drop-shadow(0px 4px 4px rgba(0, 0, 0, 0.25));
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 34px;
+    color: #000000;
+}
+
+
+@media screen and (max-width: 900px) {
+    .main-header {
+        display: none;
+    }
+
+    .wrapper {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        display: block;
+    }
+
+    .text-section p {
+        display: none;
+    }
+
+    .logo-image {
+        /* Define a ordem da imagem, garantindo que ela fique no topo */
+        order: -1;
+
+        /* Garante que a imagem se ajuste à tela */
+        max-width: 100%;
+        height: auto;
+    }
+
+    .main-content {
+        /* Altera a direção do layout para vertical */
+        flex-direction: column;
+
+        /* Centraliza os itens horizontalmente */
+        align-items: center;
+
+        /* Adiciona um espaçamento entre a imagem e o texto */
+        gap: 50px;
+
+    }
+
+    /* Novos estilos para os títulos */
+    .text-section h1 {
+        font-size: 3em;
+        text-align: center;
+        line-height: 4px;
+        /* Tamanho do seu h1 em telas menores */
+    }
+
+    .text-section h2 {
+        font-size: 1.5em;
+        text-align: center;
+        /* Tamanho do seu h2 em telas menores */
+    }
+
+    .button-main {
+        margin-top: 20px;
+        /* Adiciona um espaço maior acima do botão para separá-lo do parágrafo */
+        margin-bottom: 0;
+        /* Remove a margem inferior do botão se houver */
+        margin-left: 120px;
+    }
+
+
+
+}
